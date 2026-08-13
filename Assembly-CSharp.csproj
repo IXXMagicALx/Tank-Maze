@@ -65,10 +65,12 @@
     <Compile Include="Assets\Scripts\GameSceneScripts\TankScripts\PlayerTankScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Base\CustomGUI_Control.cs" />
     <Compile Include="Assets\Scripts\GameSceneScripts\MapCameraScript.cs" />
+    <Compile Include="Assets\Scripts\GameSceneScripts\RewardScripts\WeaponRandomScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Label.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Texture.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Toggle.cs" />
     <Compile Include="Assets\PlayerPrefsDataManager\Scripts\PlayerPrefsDataManager\PlayerPrefsDataMgr.cs" />
+    <Compile Include="Assets\Scripts\GameSceneScripts\WeaponScripts\EffectAutoDestroyScript.cs" />
     <Compile Include="Assets\Scripts\BeginSceneScripts\UIScripts\SettingPanelScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Slider.cs" />
     <Compile Include="Assets\Scripts\BeginSceneScripts\SceneScripts\BGMScript.cs" />

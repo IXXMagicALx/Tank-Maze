@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: -7218970115943088915}
   - component: {fileID: -8285716611842732916}
   m_Layer: 0
-  m_Name: Bullet1
+  m_Name: CannonHitBullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

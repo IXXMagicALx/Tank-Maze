@@ -7,9 +7,6 @@ public class Rotate : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(this.transform.parent.tag == "Enemy")
-           this.transform.Rotate(Vector3.down, rotateSpeed * Time.deltaTime);
-        else
         this.transform.Rotate(Vector3.up, rotateSpeed * Time.deltaTime);
     }
 }

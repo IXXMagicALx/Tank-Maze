@@ -7,6 +7,9 @@ public class PlayerTankScript : TankBaseScript
     //目前装备的武器
     public WeaponScript nowWeapon;
 
+    //武器架
+    public Transform weaponPos;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -43,10 +46,24 @@ public class PlayerTankScript : TankBaseScript
         //更新玩家血条UI
         GamePanelScript.Instance.UpdateHp(this.maxHp, this.hp);
     }
-
     protected override void Dead()
     {
         base.Dead();
         //弹出失败界面
+    }
+    public void ChangeWeapon(GameObject newWeapon)
+    {
+        //判断原本有没有武器
+        if(nowWeapon != null)
+        {
+            Destroy(nowWeapon.gameObject);
+            nowWeapon = null;
+        }
+        //克隆出新的武器
+        GameObject newWeaponObj = Instantiate(newWeapon, weaponPos, false);
+        nowWeapon = newWeaponObj.GetComponent<WeaponScript>();
+        //记录谁持有这个武器
+        nowWeapon.SetFather(this);
+
     }
 }
