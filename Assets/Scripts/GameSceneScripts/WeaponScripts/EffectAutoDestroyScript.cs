@@ -4,7 +4,7 @@ public class EffectAutoDestroyScript : MonoBehaviour
 {
     public float time = 1;
 
-    void Update()
+    void Start()
     {
         Destroy(this.gameObject, time);
     }

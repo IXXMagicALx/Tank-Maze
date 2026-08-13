@@ -70,6 +70,7 @@
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Texture.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Toggle.cs" />
     <Compile Include="Assets\PlayerPrefsDataManager\Scripts\PlayerPrefsDataManager\PlayerPrefsDataMgr.cs" />
+    <Compile Include="Assets\Scripts\GameSceneScripts\RewardScripts\AttributesChangeScript.cs" />
     <Compile Include="Assets\Scripts\GameSceneScripts\WeaponScripts\EffectAutoDestroyScript.cs" />
     <Compile Include="Assets\Scripts\BeginSceneScripts\UIScripts\SettingPanelScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Slider.cs" />
