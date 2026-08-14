@@ -28,7 +28,7 @@ public abstract class TankBaseScript : MonoBehaviour
     /// 受伤函数
     /// </summary>
     /// <param name="other">攻击者</param>
-    protected virtual void Hurt(TankBaseScript other)
+    public virtual void Hurt(TankBaseScript other)
     {
         int dmg = other.atk - this.def;
         if(dmg > 0)

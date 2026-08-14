@@ -167,7 +167,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2cf9e7a09db79242823e3530a9476c9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponScript
-  bullet: {fileID: 5705209717524529195, guid: 3cf1ba1eb76d4b14797b41758ad4bbd8, type: 3}
+  bulletObj: {fileID: 5705209717524529195, guid: 3cf1ba1eb76d4b14797b41758ad4bbd8, type: 3}
   shootPoints:
   - {fileID: 6416427486047961962}
   father: {fileID: 0}

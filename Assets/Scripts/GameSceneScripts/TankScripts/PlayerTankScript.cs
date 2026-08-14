@@ -10,12 +10,6 @@ public class PlayerTankScript : TankBaseScript
     //武器架
     public Transform weaponPos;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
     // Update is called once per frame
     void Update()
     {
@@ -40,7 +34,7 @@ public class PlayerTankScript : TankBaseScript
             nowWeapon.Fire();
         
     }
-    protected override void Hurt(TankBaseScript other)
+    public override void Hurt(TankBaseScript other)
     {
         base.Hurt(other);
         //更新玩家血条UI

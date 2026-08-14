@@ -30,8 +30,16 @@ public class BulletScript : MonoBehaviour
     /// <param name="other">碰撞对象</param>
     private void OnTriggerEnter(Collider other)
     {
-        if(other.CompareTag("Cube"))
+        //让弹药能在遇到 Cube 和 敌人 时 消除
+        if (other.CompareTag("Cube") ||
+           other.CompareTag("Enemy") && this.father.CompareTag("Player") || //玩家子弹击中AI
+           other.CompareTag("Player") && this.father.CompareTag("Enemy"))  //AI子弹击中玩家
         {
+            //造成伤害
+            //找到继承了tank基类的脚本
+            TankBaseScript tank = other.GetComponent<TankBaseScript>();
+            if (tank != null)
+                tank.Hurt(this.father);
             //产生特效
             GameObject.Instantiate(boomEffect, this.transform.position, this.transform.rotation);
             AudioSource effectSound = boomEffect.GetComponent<AudioSource>();
