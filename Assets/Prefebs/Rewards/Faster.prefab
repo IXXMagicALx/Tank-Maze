@@ -101,6 +101,7 @@ GameObject:
   - component: {fileID: 1747149353300727120}
   - component: {fileID: 4270707808166521179}
   - component: {fileID: 3848267985712314673}
+  - component: {fileID: 7297227253948795514}
   m_Layer: 0
   m_Name: Faster
   m_TagString: Untagged
@@ -158,5 +159,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttributesUpScript
   attributeType: 3
-  changeVlue: 20
+  changeValue: 5
   getEffect: {fileID: 3117958878226237739, guid: 6964d81bf8614284495a23d40fd21efd, type: 3}
+--- !u!114 &7297227253948795514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6017567108137570034}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f6c81ffcb93a4fb5b6007b8ab9f88, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Rotate
+  rotateSpeed: 50

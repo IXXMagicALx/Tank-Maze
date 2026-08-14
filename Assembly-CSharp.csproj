@@ -55,11 +55,13 @@
     <Compile Include="Assets\Scripts\DataStorageScripts\VoiceData.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_ToggleGroup.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Base\CustomGUI_Root.cs" />
+    <Compile Include="Assets\Scripts\GameSceneScripts\ObjectScripts\CanDestroyCubeScript.cs" />
     <Compile Include="Assets\Scripts\DataStorageScripts\RankData.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Base\CustomGUI_RectInfo.cs" />
     <Compile Include="Assets\Scripts\BeginSceneScripts\UIScripts\RankInfoPanelScript.cs" />
     <Compile Include="Assets\Scripts\GameSceneScripts\UIScripts\QuitConfirmPanelScript.cs" />
     <Compile Include="Assets\Scripts\GameSceneScripts\TankScripts\TankBaseScript.cs" />
+    <Compile Include="Assets\Scripts\GameSceneScripts\ObjectScripts\EffectAutoDestroyScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_TextField.cs" />
     <Compile Include="Assets\Scripts\GameSceneScripts\WeaponScripts\WeaponScript.cs" />
     <Compile Include="Assets\Scripts\GameSceneScripts\TankScripts\PlayerTankScript.cs" />
@@ -71,7 +73,6 @@
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Toggle.cs" />
     <Compile Include="Assets\PlayerPrefsDataManager\Scripts\PlayerPrefsDataManager\PlayerPrefsDataMgr.cs" />
     <Compile Include="Assets\Scripts\GameSceneScripts\RewardScripts\AttributesChangeScript.cs" />
-    <Compile Include="Assets\Scripts\GameSceneScripts\WeaponScripts\EffectAutoDestroyScript.cs" />
     <Compile Include="Assets\Scripts\BeginSceneScripts\UIScripts\SettingPanelScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Slider.cs" />
     <Compile Include="Assets\Scripts\BeginSceneScripts\SceneScripts\BGMScript.cs" />

@@ -101,6 +101,7 @@ GameObject:
   - component: {fileID: 1841527621235048982}
   - component: {fileID: 8953119309170211057}
   - component: {fileID: 2089572609190911756}
+  - component: {fileID: -3361285724533722081}
   m_Layer: 0
   m_Name: Shield
   m_TagString: Untagged
@@ -158,5 +159,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttributesUpScript
   attributeType: 1
-  changeVlue: 25
+  changeValue: 25
   getEffect: {fileID: 2087531995825122175, guid: ed8f5e679199a57458bd800523f22bbf, type: 3}
+--- !u!114 &-3361285724533722081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1253925916903156542}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 858f6c81ffcb93a4fb5b6007b8ab9f88, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Rotate
+  rotateSpeed: 50

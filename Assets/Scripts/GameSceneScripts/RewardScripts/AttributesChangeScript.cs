@@ -17,7 +17,7 @@ public class AttributesChangeScript : MonoBehaviour
     public E_AttributeType attributeType = E_AttributeType.Heal;
 
     //数值
-    public int changeVlue;
+    public int changeValue;
 
     //拾取特效
     public GameObject getEffect;
@@ -31,7 +31,7 @@ public class AttributesChangeScript : MonoBehaviour
             switch (attributeType)
             {
                 case E_AttributeType.Heal:
-                    player.hp += changeVlue;
+                    player.hp += changeValue;
                     if(player.hp > player.maxHp)
                        player.hp = player.maxHp;
                     //更新血条UI
@@ -39,19 +39,19 @@ public class AttributesChangeScript : MonoBehaviour
                     break;
                 case E_AttributeType.Shield:
                     //增加防御力
-                    player.def += changeVlue; 
+                    player.def += changeValue; 
                     break;
                 case E_AttributeType.Attack:
                     //增加攻击力
-                    player.atk += changeVlue;
+                    player.atk += changeValue;
                     break;
                 case E_AttributeType.Faster:
                     //提高移速
-                    player.moveSpeed += changeVlue;
+                    player.moveSpeed += changeValue;
                     break;
                 case E_AttributeType.Slower:
                     //减慢移速
-                    player.moveSpeed -= changeVlue;
+                    player.moveSpeed -= changeValue;
                     break;
             }
             //拾取特效
