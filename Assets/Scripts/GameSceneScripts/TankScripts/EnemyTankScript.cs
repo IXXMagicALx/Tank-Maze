@@ -25,6 +25,22 @@ public class EnemyTankScript : TankBaseScript
     //预设的几个巡逻位置
     public Transform[] randomTargetPoints;
     #endregion
+
+    #region 血条相关
+    //血条显示时间
+    float showTime = 0;
+    //血条背景位置
+    Rect maxHpTextureRect;
+    //血条位置
+    Rect hpTextureRect;
+
+    //血条背景图片
+    public Texture maxHpTexture;
+    //血条图片
+    public Texture hpTexture;
+
+
+    #endregion
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -77,10 +93,48 @@ public class EnemyTankScript : TankBaseScript
             bullet.SetFather(this);
         }
     }
+    public override void Hurt(TankBaseScript other)
+    {
+        base.Hurt(other);
+        showTime = 3; 
+
+    }
     protected override void Dead()
     {
         base.Dead();
         //为玩家记分
         GamePanelScript.Instance.AddScore(10);
+    }
+
+    void OnGUI()
+    {
+        if(showTime > 0)
+        {
+            showTime -= Time.deltaTime;
+
+            //世界坐标系转屏幕坐标系
+            Vector3 screenPoint = Camera.main.WorldToScreenPoint(this.transform.position);
+            //转换原点
+            screenPoint.y = Screen.height - screenPoint.y;
+
+            screenPoint.x = screenPoint.x - 50;
+            screenPoint.y = screenPoint.y - 75;
+
+            maxHpTextureRect.position = screenPoint;
+            maxHpTextureRect.height = 20;
+            maxHpTextureRect.width = 100;
+
+            //绘制血条背景
+            GUI.DrawTexture(maxHpTextureRect, maxHpTexture);
+
+            hpTextureRect.position = screenPoint;
+            hpTextureRect.height = maxHpTextureRect.height;
+            hpTextureRect.width = (hp / maxHp) * maxHpTextureRect.width;
+
+            //绘制血条
+            GUI.DrawTexture(hpTextureRect, hpTexture);
+        }
+        
+
     }
 }

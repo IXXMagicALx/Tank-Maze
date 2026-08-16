@@ -2987,9 +2987,25 @@ PrefabInstance:
       value: EnemyTank_MG
       objectReference: {fileID: 0}
     - target: {fileID: 5147062439521976449, guid: 604e49edd9978b34db2f16b5eadad123, type: 3}
+      propertyPath: hp
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 5147062439521976449, guid: 604e49edd9978b34db2f16b5eadad123, type: 3}
+      propertyPath: maxHp
+      value: 150
+      objectReference: {fileID: 0}
+    - target: {fileID: 5147062439521976449, guid: 604e49edd9978b34db2f16b5eadad123, type: 3}
+      propertyPath: hpTexture
+      value: 
+      objectReference: {fileID: 2800000, guid: 4fb925b948bf58d469ceb28c72f5763f, type: 3}
+    - target: {fileID: 5147062439521976449, guid: 604e49edd9978b34db2f16b5eadad123, type: 3}
       propertyPath: shootTarget
       value: 
       objectReference: {fileID: 1278498666}
+    - target: {fileID: 5147062439521976449, guid: 604e49edd9978b34db2f16b5eadad123, type: 3}
+      propertyPath: maxHpTexture
+      value: 
+      objectReference: {fileID: 2800000, guid: a196fd6788131ec459bfb26012466fc1, type: 3}
     - target: {fileID: 5147062439521976449, guid: 604e49edd9978b34db2f16b5eadad123, type: 3}
       propertyPath: randomTargetPoints.Array.size
       value: 2
@@ -3157,9 +3173,21 @@ PrefabInstance:
       value: EnemyTank_Cannon
       objectReference: {fileID: 0}
     - target: {fileID: 6306250777627463722, guid: c121fe032093ebe49a9a763d3f9f2bcf, type: 3}
+      propertyPath: maxHp
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 6306250777627463722, guid: c121fe032093ebe49a9a763d3f9f2bcf, type: 3}
+      propertyPath: hpTexture
+      value: 
+      objectReference: {fileID: 2800000, guid: 4fb925b948bf58d469ceb28c72f5763f, type: 3}
+    - target: {fileID: 6306250777627463722, guid: c121fe032093ebe49a9a763d3f9f2bcf, type: 3}
       propertyPath: shootTarget
       value: 
       objectReference: {fileID: 1278498666}
+    - target: {fileID: 6306250777627463722, guid: c121fe032093ebe49a9a763d3f9f2bcf, type: 3}
+      propertyPath: maxHpTexture
+      value: 
+      objectReference: {fileID: 2800000, guid: a196fd6788131ec459bfb26012466fc1, type: 3}
     - target: {fileID: 6306250777627463722, guid: c121fe032093ebe49a9a763d3f9f2bcf, type: 3}
       propertyPath: destroyEffect
       value: 
