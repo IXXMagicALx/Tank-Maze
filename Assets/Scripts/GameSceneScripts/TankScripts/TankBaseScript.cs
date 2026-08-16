@@ -5,21 +5,24 @@ using UnityEngine.Audio;
 /// </summary>
 public abstract class TankBaseScript : MonoBehaviour
 {
-    //战斗相关信息
+    #region 基础信息
     public int atk;
     public int def;
     public int maxHp;
     public float hp;
+    #endregion
 
-    //移动与旋转相关信息
+    #region 移动与旋转相关信息
+    //移动速度
     public float moveSpeed = 10;
-    public float rotateSpeed = 100;
+    //炮台
     public GameObject tankHead;
-    public float headRotateSpeed = 100;
+    
+    #endregion
     
     //死亡特效
     public GameObject destroyEffect;
-    
+
     /// <summary>
     /// 开火抽象函数
     /// </summary>
@@ -52,7 +55,7 @@ public abstract class TankBaseScript : MonoBehaviour
         //删除对象
         Destroy(this.gameObject);
         //执行死亡特效
-        if(destroyEffect != null)
+        if (destroyEffect != null)
         {
             //产生对应的死亡的特效
             GameObject obj = GameObject.Instantiate(destroyEffect, this.transform.position, this.transform.rotation);
@@ -66,6 +69,7 @@ public abstract class TankBaseScript : MonoBehaviour
             audioSource.Play();
         }
         
+
 
     }
     

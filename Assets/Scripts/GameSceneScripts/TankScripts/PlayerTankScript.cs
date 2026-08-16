@@ -4,6 +4,10 @@ using UnityEngine.EventSystems;
 
 public class PlayerTankScript : TankBaseScript
 {
+    public float rotateSpeed = 100;
+
+    public float headRotateSpeed = 100;
+
     //目前装备的武器
     public WeaponScript nowWeapon;
 

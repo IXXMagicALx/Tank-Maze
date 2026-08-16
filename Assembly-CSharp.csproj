@@ -79,6 +79,7 @@
     <Compile Include="Assets\Scripts\BeginSceneScripts\SceneScripts\BGMScript.cs" />
     <Compile Include="Assets\Scripts\DataStorageScripts\GameDataManager.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Button.cs" />
+    <Compile Include="Assets\Scripts\GameSceneScripts\TankScripts\EnemyTankScript.cs" />
     <Compile Include="Assets\Scripts\BeginSceneScripts\UIScripts\BeginPanelScript.cs" />
     <Compile Include="Assets\Scripts\BeginSceneScripts\UIScripts\Rotate.cs" />
   </ItemGroup>
