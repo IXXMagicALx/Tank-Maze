@@ -63,6 +63,7 @@
     <Compile Include="Assets\Scripts\GameSceneScripts\TankScripts\TankBaseScript.cs" />
     <Compile Include="Assets\Scripts\GameSceneScripts\ObjectScripts\EffectAutoDestroyScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_TextField.cs" />
+    <Compile Include="Assets\Scripts\GameSceneScripts\ObjectScripts\EndPointScript.cs" />
     <Compile Include="Assets\Scripts\GameSceneScripts\WeaponScripts\WeaponScript.cs" />
     <Compile Include="Assets\Scripts\GameSceneScripts\TankScripts\PlayerTankScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Base\CustomGUI_Control.cs" />
