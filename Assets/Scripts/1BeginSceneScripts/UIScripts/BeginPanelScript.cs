@@ -16,7 +16,7 @@ public class BeginPanelScript : BasePanelScript<BeginPanelScript>
         startButton.clickEvent += () =>
         {
             //切换游戏场景
-            SceneManager.LoadScene("GameScene");
+            SceneManager.LoadScene("2GameScene");
         };
         //游戏设置按键
         settingButton.clickEvent += () =>

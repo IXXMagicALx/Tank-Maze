@@ -46,8 +46,11 @@ public class PlayerTankScript : TankBaseScript
     }
     protected override void Dead()
     {
-        base.Dead();
+        //直接暂停游戏不移除主玩家，因为如果移除玩家会导致摄像机丢失
+        Time.timeScale = 0;
         //弹出失败界面
+        LosePanelScript.Instance.ShowMe();
+
     }
     public void ChangeWeapon(GameObject newWeapon)
     {

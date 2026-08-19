@@ -24,9 +24,9 @@ public class RankInfoPanelScript : BasePanelScript<RankInfoPanelScript>
             timeList.Add(this.transform.Find($"InfoTime/TimeLabel ({i})").GetComponent<CustomGUI_Label>());
         }
         //Debug.Log(rankList.Count);
-        Debug.Log(playerNameList.Count);
-        Debug.Log(scoreList.Count);
-        Debug.Log(timeList.Count);
+        //Debug.Log(playerNameList.Count);
+        //Debug.Log(scoreList.Count);
+        //Debug.Log(timeList.Count);
         //关闭按钮监听
         closeButton.clickEvent += () =>
         {

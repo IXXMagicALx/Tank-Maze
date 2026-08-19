@@ -1895,6 +1895,37 @@ MonoBehaviour:
   hpBackground: {fileID: 2111878670}
   nowScore: 0
   nowTime: 0
+--- !u!1 &1095761546
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1095761547}
+  m_Layer: 0
+  m_Name: CamPosition
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1095761547
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1095761546}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.17364816, y: 0, z: 0, w: 0.9848078}
+  m_LocalPosition: {x: 0.03, y: 3.84, z: -4.87}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 307410399774159328}
+  m_LocalEulerAnglesHint: {x: 20, y: 0, z: 0}
 --- !u!4 &1168127182 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2006572908562354001, guid: 26cf66f7c6626044fb7d86557dd06a5f, type: 3}
@@ -2300,8 +2331,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1554685264}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.20158362, y: -0, z: -0, w: 0.9794713}
-  m_LocalPosition: {x: 0, y: 4.94, z: -12.059999}
+  m_LocalRotation: {x: 0.18817006, y: -0, z: -0, w: 0.9821365}
+  m_LocalPosition: {x: 0.03, y: 3.84, z: -24.869999}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3104,9 +3135,17 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 916558581075710244, guid: 53340fc0671a69e4eab9cb1c40c4be91, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1095761547}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 53340fc0671a69e4eab9cb1c40c4be91, type: 3}
+--- !u!4 &307410399774159328 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 916558581075710244, guid: 53340fc0671a69e4eab9cb1c40c4be91, type: 3}
+  m_PrefabInstance: {fileID: 307410399774159327}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &808630151561923757
 PrefabInstance:
   m_ObjectHideFlags: 0

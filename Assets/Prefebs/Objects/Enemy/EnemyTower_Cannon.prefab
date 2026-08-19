@@ -452,9 +452,7 @@ MonoBehaviour:
   maxHp: 0
   hp: 0
   moveSpeed: 10
-  rotateSpeed: 100
-  tankHead: {fileID: 0}
-  headRotateSpeed: 100
+  tankHead: {fileID: 1753513195450450760}
   destroyEffect: {fileID: 0}
   bulletObj: {fileID: 1512707559361329060, guid: b5c28e27dd6452640a796038630d833b, type: 3}
   shootPoints:

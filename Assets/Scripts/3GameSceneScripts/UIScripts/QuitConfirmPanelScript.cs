@@ -11,7 +11,7 @@ public class QuitConfirmPanelScript : BasePanelScript<QuitConfirmPanelScript>
     {
         yesButton.clickEvent += () =>
         {
-            SceneManager.LoadScene("BeginScene");
+            SceneManager.LoadScene("1BeginScene");
         };
 
         noButton.clickEvent += () =>

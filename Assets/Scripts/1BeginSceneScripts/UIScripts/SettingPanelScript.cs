@@ -33,7 +33,7 @@ public class SettingPanelScript : BasePanelScript<SettingPanelScript>
             //关闭设置窗口
             HideMe();
             //只有开始场景中的设置面板才会重新显示开始菜单
-            if(SceneManager.GetActiveScene().name == "BeginScene")
+            if(SceneManager.GetActiveScene().name == "1BeginScene")
             {
                 //再次展示开始菜单
                 BeginPanelScript.Instance.ShowMe();

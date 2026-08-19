@@ -47,6 +47,8 @@ public class GamePanelScript : BasePanelScript<GamePanelScript>
     void Update()
     {
         nowTime += Time.deltaTime;
+        //更新暂存时间数据
+        GameDataManager.Instance.time = nowTime;
         //把时间转换成X小时X分钟X秒的形式
         time = (int)nowTime;//原类型是float向下取整
         timeLabel.content.text = "";
@@ -66,6 +68,8 @@ public class GamePanelScript : BasePanelScript<GamePanelScript>
     public void AddScore(int score)
     {
         nowScore += score;
+        //更新暂存得分数据
+        GameDataManager.Instance.score = nowScore; 
         //更新界面信息
         scoreLabel.content.text = nowScore.ToString();
     }

@@ -12,6 +12,10 @@ public class GameDataManager
     //排行榜数据对象
     public RankData rankData;
 
+    //临时记录玩家信息用于跨场景存储
+    public float time;
+    public int score;
+
 
     private GameDataManager()
     {

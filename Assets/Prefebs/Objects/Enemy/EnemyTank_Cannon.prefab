@@ -439,7 +439,7 @@ MonoBehaviour:
   hp: 100
   moveSpeed: 5
   tankHead: {fileID: 1554085110111085047}
-  destroyEffect: {fileID: 0}
+  destroyEffect: {fileID: 8263622929367696859, guid: 39e4f0ea1535ffc4ea02a29b77664160, type: 3}
   bulletObj: {fileID: 1512707559361329060, guid: b5c28e27dd6452640a796038630d833b, type: 3}
   shootPoints:
   - {fileID: 5434695005109829944}

@@ -8,7 +8,9 @@ public class EndPointScript : MonoBehaviour
         //切换场景
         if(other.CompareTag("Player"))
         {
-            SceneManager.LoadScene("BeginScene");
+            SceneManager.LoadScene("3EndScene");
         }
+        //保留玩家的坦克用作结束界面展示
+        DontDestroyOnLoad(other.gameObject);
     }
 }
