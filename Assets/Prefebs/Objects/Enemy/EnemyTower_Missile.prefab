@@ -45,7 +45,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 858f6c81ffcb93a4fb5b6007b8ab9f88, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Rotate
-  rotateSpeed: 100
+  rotateSpeed: 45
 --- !u!1 &2180679530011507813
 GameObject:
   m_ObjectHideFlags: 0
@@ -296,7 +296,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 219041a42a972b34589f96516e866b78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyTowerScript
-  atk: 0
+  atk: 240
   def: 0
   maxHp: 0
   hp: 0
@@ -307,7 +307,7 @@ MonoBehaviour:
   shootPoints:
   - {fileID: 2971332452215828818}
   - {fileID: 993919266370546488}
-  offsetTime: 3
+  offsetTime: 4
 --- !u!1 &6035556836933848991
 GameObject:
   m_ObjectHideFlags: 0

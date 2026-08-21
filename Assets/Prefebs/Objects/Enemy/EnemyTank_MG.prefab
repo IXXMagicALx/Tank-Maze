@@ -100,11 +100,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d7be33c9212f40f47b0cb857a8b93092, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyTankScript
-  atk: 0
-  def: 0
-  maxHp: 0
-  hp: 0
-  moveSpeed: 10
+  atk: 70
+  def: 40
+  maxHp: 70
+  hp: 70
+  moveSpeed: 5.5
   tankHead: {fileID: 4040972390918789746}
   destroyEffect: {fileID: 8263622929367696859, guid: 39e4f0ea1535ffc4ea02a29b77664160, type: 3}
   bulletObj: {fileID: 5705209717524529195, guid: 3cf1ba1eb76d4b14797b41758ad4bbd8, type: 3}

@@ -25,11 +25,11 @@ Transform:
   m_GameObject: {fileID: 1296566775691853290}
   serializedVersion: 2
   m_LocalRotation: {x: 0.17364816, y: -0, z: -0, w: 0.9848078}
-  m_LocalPosition: {x: 0.03, y: 3.84, z: -24.869999}
+  m_LocalPosition: {x: 0.03, y: 3.84, z: -4.87}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 7743277489637092798}
+  m_Father: {fileID: 6622324243308615662}
   m_LocalEulerAnglesHint: {x: 20, y: 0, z: 0}
 --- !u!1 &1792592134843881716
 GameObject:
@@ -151,6 +151,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1282867009926264398}
   - {fileID: 8233938619402345293}
   m_Father: {fileID: 7743277489637092798}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -309,7 +310,6 @@ Transform:
   m_Children:
   - {fileID: 6666485057173054695}
   - {fileID: 6622324243308615662}
-  - {fileID: 1282867009926264398}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!54 &7720465840697204670
@@ -374,11 +374,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c0133f76e073bdc4aa555a02d00bd220, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerTankScript
-  atk: 0
-  def: 0
-  maxHp: 0
-  hp: 0
-  moveSpeed: 10
+  atk: 120
+  def: 140
+  maxHp: 160
+  hp: 160
+  moveSpeed: 4.5
   tankHead: {fileID: 5875091352513232209}
   destroyEffect: {fileID: 1879605506282614531, guid: ab461a02e6cc1e04bb67cfbe2ca03613, type: 3}
   rotateSpeed: 100

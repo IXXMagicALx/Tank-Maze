@@ -82,6 +82,7 @@
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Slider.cs" />
     <Compile Include="Assets\Scripts\3GameSceneScripts\TankScripts\TankBaseScript.cs" />
     <Compile Include="Assets\Scripts\3GameSceneScripts\UIScripts\QuitConfirmPanelScript.cs" />
+    <Compile Include="Assets\Scripts\3GameSceneScripts\UIScripts\TankSelectPanelScript.cs" />
     <Compile Include="Assets\Scripts\3GameSceneScripts\UIScripts\LosePanelScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Button.cs" />
     <Compile Include="Assets\Scripts\4EndSceneScripts\SureScript.cs" />

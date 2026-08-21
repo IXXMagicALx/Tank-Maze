@@ -45,6 +45,16 @@ public abstract class TankBaseScript : MonoBehaviour
             }
                 
         }
+        else
+        {
+            this.hp -= 5;
+            if (this.hp <= 0)
+            {
+                //为了方便血条显示，将血量置于0
+                this.hp = 0;
+                Dead();
+            }
+        }
 
     }
     /// <summary>
