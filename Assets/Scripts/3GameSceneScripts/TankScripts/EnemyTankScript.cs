@@ -11,7 +11,7 @@ public class EnemyTankScript : TankBaseScript
     public float fireDistance = 10F;
 
     //攻击目标
-    public Transform shootTarget;
+    private Transform shootTarget;
 
     //间断发射
     //1. 间隔时间 2.记录当前时间
@@ -50,6 +50,17 @@ public class EnemyTankScript : TankBaseScript
     // Update is called once per frame
     void Update()
     {
+        //在场景中寻找玩家
+        if (shootTarget == null)
+        {
+            GameObject playerObject = GameObject.FindWithTag("Player");
+            if(playerObject != null)
+            {
+                shootTarget = playerObject.transform;
+            }
+            return;
+        }
+
         this.transform.LookAt(moveTargetPoint);
         this.transform.Translate(Vector3.forward * moveSpeed * Time.deltaTime);
         if(Vector3.Distance(this.transform.position , moveTargetPoint.position) < 0.5F)
