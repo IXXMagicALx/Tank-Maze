@@ -15,13 +15,14 @@ public class EnemyTowerScript : TankBaseScript
     // Update is called once per frame
     void Update()
     {
-        nowTime += Time.deltaTime;
-        //达到间隔时间
-        if (nowTime >= offsetTime)
-        {
-            Fire();
-            nowTime = 0;
-        }    
+ 
+            nowTime += Time.deltaTime;
+            //达到间隔时间
+            if (nowTime >= offsetTime)
+            {
+                Fire();
+                nowTime = 0;
+            }    
         
     }
 

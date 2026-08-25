@@ -159,7 +159,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AttributesUpScript
   attributeType: 4
-  changeValue: 5
+  changeValue: 1
   getEffect: {fileID: 2584261429159755807, guid: e4b41cdb8a17df54b890a3397b9e55db, type: 3}
 --- !u!114 &-6983513358401184930
 MonoBehaviour:

@@ -15,9 +15,11 @@ public class TankSelectPanelScript : BasePanelScript<TankSelectPanelScript>
 
     private GameObject cam;
 
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+
         confirmButton.clickEvent += () =>
         {
             //得到玩家的选择
@@ -38,10 +40,17 @@ public class TankSelectPanelScript : BasePanelScript<TankSelectPanelScript>
                 }
             }
 
+            Time.timeScale = 1;
+
             //关闭面板
             HideMe();
         };
 
+    }
+
+    void Update()
+    {
+        Time.timeScale = 0;
     }
     /// <summary>
     /// 

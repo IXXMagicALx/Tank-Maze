@@ -48,10 +48,20 @@ public class AttributesChangeScript : MonoBehaviour
                 case E_AttributeType.Faster:
                     //提高移速
                     player.moveSpeed += changeValue;
+                    //避免玩家移速过快
+                    if(player.moveSpeed > 40)
+                    {
+                        player.moveSpeed = 40;
+                    }
                     break;
                 case E_AttributeType.Slower:
                     //减慢移速
                     player.moveSpeed -= changeValue;
+                    //避免过慢或反方向移动
+                    if(player.moveSpeed < 2)
+                    {
+                        player.moveSpeed = 2;
+                    }
                     break;
             }
             //拾取特效

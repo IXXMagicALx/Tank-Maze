@@ -21,3 +21,4 @@ Thumbs.db
 *.apk
 *.aab
 *.unitypackage
+Release/

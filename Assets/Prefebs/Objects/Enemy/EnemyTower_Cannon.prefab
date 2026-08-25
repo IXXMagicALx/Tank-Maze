@@ -447,7 +447,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 219041a42a972b34589f96516e866b78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyTowerScript
-  atk: 160
+  atk: 140
   def: 0
   maxHp: 0
   hp: 0

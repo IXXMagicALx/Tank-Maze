@@ -7,6 +7,8 @@ public class Rotate : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        this.transform.Rotate(Vector3.up, rotateSpeed * Time.deltaTime);
+        
+            this.transform.Rotate(Vector3.up, rotateSpeed * Time.deltaTime);
+        
     }
 }
