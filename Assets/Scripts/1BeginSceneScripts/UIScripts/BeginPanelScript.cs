@@ -18,6 +18,7 @@ public class BeginPanelScript : BasePanelScript<BeginPanelScript>
             //切换游戏场景
             SceneManager.LoadScene("2GameScene");
         };
+
         //游戏设置按键
         settingButton.clickEvent += () =>
         {
@@ -27,12 +28,14 @@ public class BeginPanelScript : BasePanelScript<BeginPanelScript>
             HideMe();
 
         };
+
         //退出游戏按键
         quitButton.clickEvent += () =>
         {
             //退出游戏
             Application.Quit();
         };
+
         //排行榜按键
         rankInfoButton.clickEvent += () =>
         {
@@ -41,7 +44,6 @@ public class BeginPanelScript : BasePanelScript<BeginPanelScript>
             //因为点击具有穿透效果，需要使开始菜单失活
             HideMe();
         };
-
 
     }
 }

@@ -21,8 +21,6 @@ public class GamePanelScript : BasePanelScript<GamePanelScript>
     
     void Start()
     {
-
-
         settingButton.clickEvent += () =>
         {
             //打开游戏场景的设置界面
@@ -46,6 +44,7 @@ public class GamePanelScript : BasePanelScript<GamePanelScript>
 
     void Update()
     {
+
         nowTime += Time.deltaTime;
         //更新暂存时间数据
         GameDataManager.Instance.time = nowTime;
@@ -64,7 +63,10 @@ public class GamePanelScript : BasePanelScript<GamePanelScript>
         timeLabel.content.text += time % 60 + "秒";
 
     }
-
+    /// <summary>
+    /// 加分
+    /// </summary>
+    /// <param name="score"></param>
     public void AddScore(int score)
     {
         nowScore += score;
@@ -73,7 +75,11 @@ public class GamePanelScript : BasePanelScript<GamePanelScript>
         //更新界面信息
         scoreLabel.content.text = nowScore.ToString();
     }
-
+    /// <summary>
+    /// 更新血条
+    /// </summary>
+    /// <param name="maxHp"></param>
+    /// <param name="nowHp"></param>
     public void UpdateHp(int maxHp, float nowHp)
     {
         hpWidth = hpBackground.guiRect.width;

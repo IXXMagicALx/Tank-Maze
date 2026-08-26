@@ -77,6 +77,7 @@
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Toggle.cs" />
     <Compile Include="Assets\Scripts\2DataStorageScripts\VoiceData.cs" />
     <Compile Include="Assets\PlayerPrefsDataManager\Scripts\PlayerPrefsDataManager\PlayerPrefsDataMgr.cs" />
+    <Compile Include="Assets\Scripts\4EndSceneScripts\ConfirmCubeScript.cs" />
     <Compile Include="Assets\Scripts\3GameSceneScripts\UIScripts\GamePanelScript.cs" />
     <Compile Include="Assets\Scripts\1BeginSceneScripts\UIScripts\BeginPanelScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Slider.cs" />
@@ -85,7 +86,6 @@
     <Compile Include="Assets\Scripts\3GameSceneScripts\UIScripts\TankSelectPanelScript.cs" />
     <Compile Include="Assets\Scripts\3GameSceneScripts\UIScripts\LosePanelScript.cs" />
     <Compile Include="Assets\CustomGUI\Scripts\Control\CustomGUI_Button.cs" />
-    <Compile Include="Assets\Scripts\4EndSceneScripts\SureScript.cs" />
     <Compile Include="Assets\Scripts\1BeginSceneScripts\UIScripts\RankInfoPanelScript.cs" />
     <Compile Include="Assets\Scripts\4EndSceneScripts\ShowTankScript.cs" />
   </ItemGroup>

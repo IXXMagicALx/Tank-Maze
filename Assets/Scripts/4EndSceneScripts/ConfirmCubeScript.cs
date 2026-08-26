@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Windows;
 
-public class SureScript : MonoBehaviour
+public class ConfirmCubeScript : MonoBehaviour
 {
     private void OnTriggerEnter(Collider other)
     {

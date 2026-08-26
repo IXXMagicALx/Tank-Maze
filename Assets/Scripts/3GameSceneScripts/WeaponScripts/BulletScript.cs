@@ -32,8 +32,8 @@ public class BulletScript : MonoBehaviour
     {
         //让弹药能在遇到 Cube 和 敌人 时 消除
         if (other.CompareTag("Cube") ||
-           other.CompareTag("Enemy") && this.father.CompareTag("Player") || //玩家子弹击中AI
-           other.CompareTag("Player") && this.father.CompareTag("Enemy"))  //AI子弹击中玩家
+            other.CompareTag("Enemy") && this.father.CompareTag("Player") || //玩家子弹击中敌人
+            other.CompareTag("Player") && this.father.CompareTag("Enemy"))  //敌人子弹击中玩家
         {
             //造成伤害
             //找到继承了tank基类的脚本

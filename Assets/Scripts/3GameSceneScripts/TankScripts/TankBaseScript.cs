@@ -35,27 +35,17 @@ public abstract class TankBaseScript : MonoBehaviour
     {
         int dmg = other.atk - this.def;
         if(dmg > 0)
-        {
-            this.hp -= dmg;
-            if (this.hp <= 0)
-            {
-                //为了方便血条显示，将血量置于0
-                this.hp = 0;
-                Dead();
-            }
-                
-        }
+        this.hp -= dmg;
+        //至少会受到5点伤害，防止防御力加成导致的数值崩坏
         else
-        {
-            this.hp -= 5;
-            if (this.hp <= 0)
-            {
-                //为了方便血条显示，将血量置于0
-                this.hp = 0;
-                Dead();
-            }
-        }
+        this.hp -= 5;
 
+        if (this.hp <= 0)
+        {
+            //为了方便血条显示，将血量置于0
+            this.hp = 0;
+            Dead();
+        }
     }
     /// <summary>
     /// 死亡函数
@@ -78,8 +68,6 @@ public abstract class TankBaseScript : MonoBehaviour
             //避免没有勾选Play on Awake
             audioSource.Play();
         }
-        
-
 
     }
     

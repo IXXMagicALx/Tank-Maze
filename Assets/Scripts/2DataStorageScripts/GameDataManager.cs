@@ -12,7 +12,7 @@ public class GameDataManager
     //排行榜数据对象
     public RankData rankData;
 
-    //临时记录玩家信息用于跨场景存储
+    //临时记录玩家信息用于在结束场景展示并存储
     public float time;
     public int score;
 
@@ -24,10 +24,10 @@ public class GameDataManager
         
         //为了避免第一次进入游戏没有数据可加载
         //如果是第一次进入游戏
-        if (!voiceData.isNotFirstTime)
+        if (voiceData.isFirstTime)
         {
-            //第一次之后将标识置为非
-            voiceData.isNotFirstTime = true;
+            //第一次之后将标识置为FALSE
+            voiceData.isFirstTime = false;
             //初始化声音信息
             voiceData.isBGMOpen = true;
             voiceData.bgmVolume = 0.7F;
@@ -98,7 +98,7 @@ public class GameDataManager
         //如果超过十个了就要清除数据
         if(rankData.rankDataList.Count > 10)
         {
-            //注意需要减一，因为索引从0开始
+            //注意需要-1，因为索引从0开始
             for(int i = rankData.rankDataList.Count - 1; i >= 10; i--)
             {
                 rankData.rankDataList.RemoveAt(i);

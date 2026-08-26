@@ -19,6 +19,8 @@ public class TankSelectPanelScript : BasePanelScript<TankSelectPanelScript>
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        //暂停
+        Time.timeScale = 0;
 
         confirmButton.clickEvent += () =>
         {
@@ -40,6 +42,7 @@ public class TankSelectPanelScript : BasePanelScript<TankSelectPanelScript>
                 }
             }
 
+            //结束暂停
             Time.timeScale = 1;
 
             //关闭面板
@@ -47,15 +50,11 @@ public class TankSelectPanelScript : BasePanelScript<TankSelectPanelScript>
         };
 
     }
-
-    void Update()
-    {
-        Time.timeScale = 0;
-    }
+    
     /// <summary>
-    /// 
+    /// 创建玩家视角相机
     /// </summary>
-    /// <param name="camPosition"></param>
+    /// <param name="camPosition">玩家视角相机固定位置</param>
     void ChangeMainCamera(Transform camPosition)
     {
         //实例化一个跟随相机
@@ -77,7 +76,9 @@ public class TankSelectPanelScript : BasePanelScript<TankSelectPanelScript>
         tankFollowCamera.tag = "MainCamera";
 
     }
-
+    /// <summary>
+    /// 删除主视角相机
+    /// </summary>
     public void DestroyTankFollowCamera()
     {
         if(cam != null)

@@ -18,8 +18,9 @@ public class QuitConfirmPanelScript : BasePanelScript<QuitConfirmPanelScript>
         {
             HideMe();
         };
-
-        HideMe();
+        
+        //使窗口默认失活
+        this.gameObject.SetActive(false);
     }
 
     public override void HideMe()

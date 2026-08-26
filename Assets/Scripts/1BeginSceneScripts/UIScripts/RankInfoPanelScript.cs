@@ -7,7 +7,6 @@ public class RankInfoPanelScript : BasePanelScript<RankInfoPanelScript>
     //关闭按钮
     public CustomGUI_Button closeButton;
     //存储排行榜信息的列表
-    //private List<CustomGUI_Label> rankList = new List<CustomGUI_Label>();
     private List<CustomGUI_Label> playerNameList = new List<CustomGUI_Label>();
     private List<CustomGUI_Label> scoreList = new List<CustomGUI_Label>();
     private List<CustomGUI_Label> timeList = new List<CustomGUI_Label>();
@@ -18,16 +17,12 @@ public class RankInfoPanelScript : BasePanelScript<RankInfoPanelScript>
         //得到排行信息的文本控件
         for(int i = 1; i <= 10; i++)
         {
-            //rankList.Add(this.transform.Find($"InfoRank/RankLabel ({i})").GetComponent<CustomGUI_Label>());
             playerNameList.Add(this.transform.Find($"InfoPlayerName/PlayerNameLabel ({i})").GetComponent<CustomGUI_Label>());
             scoreList.Add(this.transform.Find($"InfoScore/ScoreLabel ({i})").GetComponent<CustomGUI_Label>());
             timeList.Add(this.transform.Find($"InfoTime/TimeLabel ({i})").GetComponent<CustomGUI_Label>());
         }
-        //Debug.Log(rankList.Count);
-        //Debug.Log(playerNameList.Count);
-        //Debug.Log(scoreList.Count);
-        //Debug.Log(timeList.Count);
-        //关闭按钮监听
+        
+        //关闭按钮
         closeButton.clickEvent += () =>
         {
             //关闭排行榜窗口
@@ -75,8 +70,5 @@ public class RankInfoPanelScript : BasePanelScript<RankInfoPanelScript>
             timeList[i].content.text += time % 60 + "秒";
         }
     }
-
-    
-
 
 }

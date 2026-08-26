@@ -19,7 +19,6 @@ public class SettingPanelScript : BasePanelScript<SettingPanelScript>
        
         //音乐滑条
         musicSlider.changeValue += (value) => GameDataManager.Instance.SetBGMVolume(value);
-       
 
         //音效开关按钮
         soundToggle.changeValue += (sel) => GameDataManager.Instance.OpenOrCloseSoundToggle(sel);
@@ -42,7 +41,7 @@ public class SettingPanelScript : BasePanelScript<SettingPanelScript>
         };
 
         //使窗口默认失活
-        HideMe();
+        this.gameObject.SetActive(false);
     }
 
     /// <summary>
@@ -69,9 +68,13 @@ public class SettingPanelScript : BasePanelScript<SettingPanelScript>
         //每次显示面板时，更新面板的数据
         UpdatePanelInfo();
     }
+    /// <summary>
+    /// 
+    /// </summary>
     public override void HideMe()
     {
         base.HideMe();
+        if(SceneManager.GetActiveScene().name == "2GameScene")
         //使重新开始计时
         Time.timeScale = 1.0f;
     }

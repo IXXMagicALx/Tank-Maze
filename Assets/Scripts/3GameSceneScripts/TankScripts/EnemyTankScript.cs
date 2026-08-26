@@ -126,8 +126,9 @@ public class EnemyTankScript : TankBaseScript
             //世界坐标系转屏幕坐标系
             Vector3 screenPoint = Camera.main.WorldToScreenPoint(this.transform.position);
             //转换原点
+            //UI坐标系的原点在左上，而屏幕坐标系的原点在左下
             screenPoint.y = Screen.height - screenPoint.y;
-
+            //进行一定的偏移使得UI在合适位置
             screenPoint.x = screenPoint.x - 50;
             screenPoint.y = screenPoint.y - 75;
 
