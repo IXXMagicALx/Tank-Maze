@@ -13,7 +13,7 @@ public class TankSelectPanelScript : BasePanelScript<TankSelectPanelScript>
 
     public Transform startPoint;
 
-    private GameObject cam;
+    private GameObject tankFollowCamera;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -58,20 +58,18 @@ public class TankSelectPanelScript : BasePanelScript<TankSelectPanelScript>
     void ChangeMainCamera(Transform camPosition)
     {
         //实例化一个跟随相机
-        GameObject tankFollowCamera = Instantiate(cameraPrefab, camPosition);
-        cam = tankFollowCamera;
+        tankFollowCamera = Instantiate(cameraPrefab, camPosition);
+        
 
-        //将跟随相机更改为主相机
+        //先获取场景中的主相机，从而判断场景中是否存在主相机
         Camera oldMainCamera = Camera.main;
+        //将跟随相机更改为主相机
         if (oldMainCamera != null)
         {
             //使原主相机失去标签并失活
             oldMainCamera.tag = "Untagged";
             oldMainCamera.enabled = false;
-            //去掉AudioListener
-            Component oldListener = oldMainCamera.GetComponent<AudioListener>();
-            if (oldListener != null)
-                Destroy(oldListener);
+            
         }
         tankFollowCamera.tag = "MainCamera";
 
@@ -81,10 +79,10 @@ public class TankSelectPanelScript : BasePanelScript<TankSelectPanelScript>
     /// </summary>
     public void DestroyTankFollowCamera()
     {
-        if(cam != null)
+        if(tankFollowCamera != null)
         {
-            Destroy(cam);
-            cam = null;
+            Destroy(tankFollowCamera);
+            tankFollowCamera = null;
         }
     }
 }
